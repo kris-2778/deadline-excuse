@@ -34,7 +34,7 @@ stock AI gag.
 
 `python3 main.py` writes the line plus a newline to `/output/entry.txt`.
 Standard library only, deterministic — two runs produce byte-identical
-output.
+output. Revision: a WORD_LIMIT = 30 guard was added in this session to enforce the bounty limit before writing.
 
 ## Repo (for submission)
 
